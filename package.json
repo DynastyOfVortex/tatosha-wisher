@@ -1,0 +1,20 @@
+{
+  "name": "tatosha-wisher",
+  "version": "1.0.0",
+  "description": "Репозиторий GAS-проекта телеграм бота, интегрированном в Google Таблице.",
+  "homepage": "https://github.com/DynastyOfVortex/tatosha-wisher#readme",
+  "bugs": {
+    "url": "https://github.com/DynastyOfVortex/tatosha-wisher/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DynastyOfVortex/tatosha-wisher.git"
+  },
+  "license": "ISC",
+  "author": "vortexzy",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
